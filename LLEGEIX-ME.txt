@@ -1,0 +1,21 @@
+COMPARADOR DE RELLOTGES — v1.0
+
+INSTAL·LACIÓ
+1. Descomprimeix el ZIP. Puja TOTS els fitxers i la carpeta imatges/ al directori escollit del teu hosting. Mantén els noms i l'estructura.
+2. Obre l'URL del directori amb HTTPS. No obris index.html directament des de Fitxers: el catàleg automàtic i el service worker necessiten un servidor web.
+3. A iPhone/iPad: Safari > Compartir > Afegir a la pantalla d'inici. A Android: Chrome > menú > Instal·lar aplicació (o Afegir a pantalla d'inici).
+
+CATÀLEG
+- cataleg.xlsx és l'única font de dades. El full Catàleg conté les columnes. El full Instruccions explica el format.
+- Les set files de prova són inventades, NO corresponen a productes reals. Substitueix-les per l'inventari verificat.
+- Una fila per model/variant, ID únic i estable. Les bateries es consignen en hores. No verificat no vol dir No.
+- A Imatge, indica una URL HTTPS directa o una ruta relativa, p. ex. imatges/garmin-xxx.jpg. Puja la foto al servidor amb el nom exacte. Sense foto, es mostra una icona genèrica.
+- Per actualitzar tot l'equip, substitueix cataleg.xlsx al servidor; torna a obrir o recarrega la PWA amb connexió. Per actualitzar només un dispositiu, Catàleg > Seleccionar Excel. La còpia local té prioritat fins que premis Recuperar catàleg del servidor.
+- El lector admet fitxers .xlsx normals (no .xls, ni xifrats, ni macros); requereix navegador actual compatible amb DecompressionStream deflate-raw. Empra valors de cel·la, no imatges incrustades ni fórmules sense valor desat.
+- Sense connexió, la PWA està dissenyada per recuperar la darrera còpia guardada. Les fotos externes poden no estar disponibles.
+
+PROVES
+S'ha verificat la lectura del fitxer Excel, selecció de tres models, filtre de diferències, importació i recuperació del catàleg en Chromium amb xarxa/emmagatzematge simulats. L'entorn de prova bloqueja la navegació a un servidor local; cal verificar instal·lació i servei offline reals a Safari/Chrome quan es publiqui.
+
+PRIVACITAT
+No hi ha backend ni autenticació. No hi incloguis dades de clients o informació interna que no es pugui publicar. Si cal restringir l'accés, configura autenticació al hosting abans de compartir l'URL.
