@@ -1,0 +1,19 @@
+COMPARADOR DE RELOJES — versión 2.0 en español
+
+GITHUB PAGES
+1. Descomprime el ZIP y sube su contenido a la raíz del mismo repositorio GitHub. Sustituye los archivos anteriores.
+2. El catálogo nuevo se llama catalogo.xlsx. Puedes eliminar cataleg.xlsx y LLEGEIX-ME.txt antiguos.
+3. En Settings > Pages, conserva la publicación desde main y / (root).
+4. Abre la URL HTTPS de GitHub Pages. En iPhone, Safari > Compartir > Añadir a pantalla de inicio. En Android, Chrome > menú > Instalar aplicación.
+5. Si ves la versión antigua, cierra la aplicación y vuelve a abrirla con conexión. Si persiste, abre la URL en Safari y recarga; si hace falta, vuelve a añadirla a la pantalla de inicio.
+
+CATÁLOGO
+- catalogo.xlsx contiene 115 modelos y variantes y 59 campos, en cinco marcas. Mantén la hoja Catálogo y sus encabezados en español.
+- Una fila por variante. Mantén cada ID único y estable. Las autonomías numéricas se guardan en horas. No verificado no equivale a No.
+- Usa una URL HTTPS directa para la foto o una ruta relativa (por ejemplo, imagenes/modelo.jpg). Si falta la imagen, aparece un icono genérico.
+- Para actualizar todos los dispositivos sustituye catalogo.xlsx en GitHub. Para actualizar solo el dispositivo, usa Catálogo > Seleccionar Excel. Recuperar catálogo del servidor restaura la copia publicada.
+- La versión española utiliza nuevas claves de almacenamiento para evitar cargar el catálogo antiguo en catalán. Las importaciones locales previas no se migran automáticamente.
+- Se admiten archivos .xlsx sin macros ni cifrado y con valores guardados; se necesita un navegador moderno. El modo sin conexión requiere una carga inicial con conexión; las imágenes externas podrían no estar disponibles.
+
+PRIVACIDAD Y VERIFICACIÓN
+No hay autenticación. No incluyas información interna ni datos personales de clientes en GitHub Pages público. Las especificaciones, precios, fotos y existencias pendientes de verificación conservan las limitaciones del catálogo de origen.
