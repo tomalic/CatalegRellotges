@@ -1,4 +1,4 @@
-COMPARADOR DE RELOJES — versión 2.0 en español
+COMPARADOR DE RELOJES — versión 3.0 en español
 
 GITHUB PAGES
 1. Descomprime el ZIP y sube su contenido a la raíz del mismo repositorio GitHub. Sustituye los archivos anteriores.
@@ -17,3 +17,10 @@ CATÁLOGO
 
 PRIVACIDAD Y VERIFICACIÓN
 No hay autenticación. No incluyas información interna ni datos personales de clientes en GitHub Pages público. Las especificaciones, precios, fotos y existencias pendientes de verificación conservan las limitaciones del catálogo de origen.
+
+NOVEDADES 3.0
+- Pulsa una foto para ampliarla a pantalla completa.
+- La mejor prestación comparable se resalta en verde; no se resaltan empates generales ni datos desconocidos.
+- Valoración 0–10: batería 25%, deporte/salud 25%, conectividad 25%, resistencia/seguridad 15%, pantalla/cristal 10%. Se calcula sobre el peso de los datos conocidos y se indica la cobertura; no se calcula con menos del 60%. Los valores desconocidos no se convierten en No.
+- La nota es orientativa, no es una valoración de calidad-precio ni de calidad de fabricación. Los criterios se mantienen fijos al importar otros catálogos.
+- Si existe una importación local previa, usa Catálogo > Recuperar catálogo del servidor para cargar el Excel actualizado con imágenes.
