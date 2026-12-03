@@ -1,3 +1,8 @@
+Versión 4.0 — 127 modelos y variantes, 9 marcas.
+Actualización desde v3: sustituye catalogo.xlsx, schema.js, app.js, index.html y sw.js.
+La puntuación general se mantiene. Los anillos se comparan como dispositivos sin pantalla.
+Se han renovado las claves de caché del catálogo; vuelve a importar cualquier Excel local personalizado si lo necesitas.
+
 COMPARADOR DE RELOJES — versión 3.0 en español
 
 GITHUB PAGES
